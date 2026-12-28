@@ -4,8 +4,8 @@ Thank you for helping improve **Saturn**!
 
 ## Getting Started
 
-1. Read our [Code of Conduct](CODE_OF_CONDUCT.md) and the [Contributing docs](https://sartun-vpn.github.io/contributing/).
-2. Fork the target repository under `sartun-vpn` and create a focused branch from `main` (or `dev` for `saturn-panel`).
+1. Read our [Code of Conduct](CODE_OF_CONDUCT.md) and the [Contributing docs](https://saturn-vpn.github.io/contributing/).
+2. Fork the target repository under `saturn-vpn` and create a focused branch from `main` (or `dev` for `saturn-panel`).
 3. Make clean, well-scoped changes matching the repository conventions.
 
 ## Local Checks
@@ -19,5 +19,5 @@ Thank you for helping improve **Saturn**!
 
 - Keep LF line endings on scripts, YAML, Java, Swift, XML, plist, Go, and `.mjs` files (`git diff --check`).
 - Never commit private keys, keystores, tokens, real share links, or real user profiles.
-- Update relevant documentation when adding or changing user-facing flags or behavior. Link to Releases pages instead of hard-coding unpublished asset names; use the canonical `sartun-vpn` organization and `https://sartun-vpn.github.io/` URLs.
+- Update relevant documentation when adding or changing user-facing flags or behavior. Link to Releases pages instead of hard-coding unpublished asset names; use the canonical `saturn-vpn` organization and `https://saturn-vpn.github.io/` URLs.
 - Ensure CI passes cleanly before requesting review.
