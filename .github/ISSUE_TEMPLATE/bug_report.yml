@@ -13,7 +13,7 @@ body:
     id: version
     attributes:
       label: Version / release tag
-      placeholder: e.g. v1.0.0 (saturn), 2.0.0 (client), panel YY.MM.DD
+      placeholder: e.g. v1.0.1 (saturn), 2.0.1 (client), panel YY.MM.DD
     validations:
       required: true
   - type: input
