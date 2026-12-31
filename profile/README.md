@@ -24,6 +24,23 @@
 
 **One command. One link. One connect button.** Independent, high-speed, censorship-resistant VPN protocol (`SATURN v1.0.1` in Rust), one-command self-hosted control panels (`saturn-panel` in Python & Go), and native clients for Windows, macOS, Android, and iOS backed by a shared `.NET 10` core.
 
+## Visual preview
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/saturn-vpn/saturn-vpn.github.io/main/docs/public/images/screenshot-dark.png" alt="Saturn VPN client dark theme" /><br/><sub><strong>Dark theme</strong></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/saturn-vpn/saturn-vpn.github.io/main/docs/public/images/screenshot-connected.png" alt="Saturn VPN client connected over QUIC" /><br/><sub><strong>Connected (QUIC)</strong></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/saturn-vpn/saturn-vpn.github.io/main/docs/public/images/screenshot-light.png" alt="Saturn VPN client light theme" /><br/><sub><strong>Light theme</strong></sub></td>
+    <td align="center" width="25%"><img src="https://raw.githubusercontent.com/saturn-vpn/saturn-vpn.github.io/main/docs/public/images/panel-invite.png" alt="Saturn one-click HTTPS invite page" /><br/><sub><strong>HTTPS invite page</strong></sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saturn-vpn/saturn-vpn.github.io/main/docs/public/images/panel-dashboard.png" alt="Saturn self-hosted control panel dashboard" width="88%" />
+</p>
+
+## Architecture
+
 ```mermaid
 flowchart LR
   Clients["Clients (Windows · macOS · Android · iOS)"] -->|"HTTPS share link / subscription"| Panel["saturn-panel (Python or Go)"]
@@ -69,6 +86,6 @@ In **Clients**, rotate a password to keep the same share URL, disable a client t
 | **iOS Client** | [saturn-client-ios](https://github.com/saturn-vpn/saturn-client-ios) | `v2.0.1` | MIT | `.NET 10` iOS, `NEPacketTunnelProvider` | [Docs](https://saturn-vpn.github.io/clients/ios) · [Releases](https://github.com/saturn-vpn/saturn-client-ios/releases/latest) |
 | **Documentation** | [saturn-vpn.github.io](https://github.com/saturn-vpn/saturn-vpn.github.io) | — | MIT | VitePress | [Live Site](https://saturn-vpn.github.io/) |
 
-## Security
+## Security & community
 
-Report vulnerabilities privately via GitHub Security Advisories on the affected repository. Do not post share links, tokens, or private keys in public issues. See [SECURITY.md](https://github.com/saturn-vpn/.github/blob/main/SECURITY.md).
+Report vulnerabilities privately via GitHub Security Advisories on the affected repository. Do not post share links, tokens, or private keys in public issues. See [SECURITY.md](https://github.com/saturn-vpn/.github/blob/main/SECURITY.md), [CONTRIBUTING.md](https://github.com/saturn-vpn/.github/blob/main/CONTRIBUTING.md), [SUPPORT.md](https://github.com/saturn-vpn/.github/blob/main/SUPPORT.md), and [CODE_OF_CONDUCT.md](https://github.com/saturn-vpn/.github/blob/main/CODE_OF_CONDUCT.md).
