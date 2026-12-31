@@ -1,6 +1,28 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saturn-vpn/.github/main/assets/banners/org.svg" alt="Saturn VPN" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://saturn-vpn.github.io/"><img src="https://img.shields.io/badge/docs-saturn--vpn.github.io-8B5CF6" alt="Website & Docs" /></a>
+  <a href="https://github.com/saturn-vpn/saturn/releases/latest"><img src="https://img.shields.io/badge/protocol-v1.0.1-5B8DEF" alt="Protocol v1.0.1" /></a>
+  <a href="https://github.com/saturn-vpn/saturn-panel/releases/latest"><img src="https://img.shields.io/badge/panel-26.12.29-6C9CFF" alt="Panel 26.12.29" /></a>
+  <a href="https://saturn-vpn.github.io/clients/"><img src="https://img.shields.io/badge/clients-v2.0.1-512BD4" alt="Clients v2.0.1" /></a>
+  <a href="https://github.com/saturn-vpn/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-10D99B" alt="License" /></a>
+</p>
+
+<p align="center">
+  <a href="https://saturn-vpn.github.io/">Website</a> ·
+  <a href="https://saturn-vpn.github.io/guide/getting-started">Getting Started</a> ·
+  <a href="https://saturn-vpn.github.io/protocol/">Protocol</a> ·
+  <a href="https://saturn-vpn.github.io/panel/">Panel</a> ·
+  <a href="https://saturn-vpn.github.io/clients/">Clients</a> ·
+  <a href="https://github.com/saturn-vpn/.github/blob/main/CONTRIBUTING.md">Contributing</a> ·
+  <a href="https://github.com/saturn-vpn/.github/blob/main/SECURITY.md">Security</a>
+</p>
+
 # Saturn VPN
 
-Independent, high-speed, censorship-resistant VPN protocol and cross-platform ecosystem built in Rust and .NET 10.
+**One command. One link. One connect button.** Independent, high-speed, censorship-resistant VPN protocol (`SATURN v1.0.1` in Rust), one-command self-hosted control panels (`saturn-panel` in Python & Go), and native clients for Windows, macOS, Android, and iOS backed by a shared `.NET 10` core.
 
 ```mermaid
 flowchart LR
@@ -36,11 +58,16 @@ In **Clients**, rotate a password to keep the same share URL, disable a client t
 
 ## Repositories
 
-- **[saturn](https://github.com/saturn-vpn/saturn)** — Rust v1.0.1 protocol core (`saturn-core`), QUIC/H3 + TCP/TLS H2 node (`saturn-node`), user-space TUN stack, admin API, and C-ABI/JNI crate (`saturn-ffi`).
-- **[saturn-panel](https://github.com/saturn-vpn/saturn-panel)** — Python control panel and independent compact Go server panel (`saturn-server-panel`) with one-command install, stable `/s/<token>` share links, routing, and API.
-- **[saturn-client-shared](https://github.com/saturn-vpn/saturn-client-shared)** — Portable .NET 10 core (v2.0.1), Ed25519, `saturn://v1` codec, subscription client, routing, and shared ViewModels.
-- **Platform clients (v2.0.1):** [saturn-client-windows](https://github.com/saturn-vpn/saturn-client-windows) (WPF), [saturn-client-macos](https://github.com/saturn-vpn/saturn-client-macos) (Avalonia), [saturn-client-android](https://github.com/saturn-vpn/saturn-client-android) (`VpnService` + JNI), [saturn-client-ios](https://github.com/saturn-vpn/saturn-client-ios) (`NEPacketTunnelProvider` + `SaturnCore.xcframework`).
-- **[saturn-vpn.github.io](https://github.com/saturn-vpn/saturn-vpn.github.io)** — Documentation source for [saturn-vpn.github.io](https://saturn-vpn.github.io/).
+| Component | Repository | Version | License | Stack | Docs & Releases |
+| --- | --- | --- | --- | --- | --- |
+| **SATURN Protocol** | [saturn](https://github.com/saturn-vpn/saturn) | `v1.0.1` | MIT | Rust (`saturn-core`, `saturn-node`, `saturn-ffi`) | [Docs](https://saturn-vpn.github.io/protocol/) · [Releases](https://github.com/saturn-vpn/saturn/releases/latest) |
+| **Control Panel** | [saturn-panel](https://github.com/saturn-vpn/saturn-panel) | `26.12.29` | Apache-2.0 | Python + Go (`saturn-server-panel`) | [Docs](https://saturn-vpn.github.io/panel/) · [Releases](https://github.com/saturn-vpn/saturn-panel/releases/latest) |
+| **Shared Client Core** | [saturn-client-shared](https://github.com/saturn-vpn/saturn-client-shared) | `v2.0.1` | MIT | Portable `.NET 10` (`net10.0`) | [Docs](https://saturn-vpn.github.io/clients/shared-core) · [Releases](https://github.com/saturn-vpn/saturn-client-shared/releases/latest) |
+| **Windows Client** | [saturn-client-windows](https://github.com/saturn-vpn/saturn-client-windows) | `v2.0.1` | MIT | `.NET 10`, WPF, Wintun, DPAPI | [Docs](https://saturn-vpn.github.io/clients/windows) · [Releases](https://github.com/saturn-vpn/saturn-client-windows/releases/latest) |
+| **macOS Client** | [saturn-client-macos](https://github.com/saturn-vpn/saturn-client-macos) | `v2.0.1` | MIT | `.NET 10`, Avalonia 11, Keychain | [Docs](https://saturn-vpn.github.io/clients/macos) · [Releases](https://github.com/saturn-vpn/saturn-client-macos/releases/latest) |
+| **Android Client** | [saturn-client-android](https://github.com/saturn-vpn/saturn-client-android) | `v2.0.1` | MIT | `.NET 10` Android, `VpnService`, JNI | [Docs](https://saturn-vpn.github.io/clients/android) · [Releases](https://github.com/saturn-vpn/saturn-client-android/releases/latest) |
+| **iOS Client** | [saturn-client-ios](https://github.com/saturn-vpn/saturn-client-ios) | `v2.0.1` | MIT | `.NET 10` iOS, `NEPacketTunnelProvider` | [Docs](https://saturn-vpn.github.io/clients/ios) · [Releases](https://github.com/saturn-vpn/saturn-client-ios/releases/latest) |
+| **Documentation** | [saturn-vpn.github.io](https://github.com/saturn-vpn/saturn-vpn.github.io) | — | MIT | VitePress | [Live Site](https://saturn-vpn.github.io/) |
 
 ## Security
 
